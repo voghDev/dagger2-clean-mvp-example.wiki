@@ -8,9 +8,9 @@ Here we will document some of the conventions followed during the Development
 
 UI Classes conventions are the ones followed by Android, plus some more trivial ones
 
- - activities: Must end with `Activity`. e.g. UserDetailActivity, UsersActivity
- - fragments: Must end with `Fragment`. e.g. UserProfileFragment
- - CustomViews: Must end with `View`, e.g. GroupStatsView
+ - activities: Must end with `Activity`. e.g. `UserDetailActivity`, `UsersActivity`
+ - fragments: Must end with `Fragment`. e.g. `UserProfileFragment`
+ - CustomViews: Must end with `View`, e.g. `GroupStatsView`
  - renderers: Must finish with `Renderer`
  - layouts: everything lowercase, words separated by underscores, starting with layout type
     - view_group_stats.xml
