@@ -22,6 +22,19 @@ UI Classes conventions are the ones followed by Android, plus some more trivial 
     - type of widget (tv for `Textview`, et for `EditText`, iv for `ImageView`, lyt for Layouts)
     - semantic name of the widget, optionally separated by underscores
     - examples: user_profile_tv_name, user_detail_et_description
+ - type of widget prefixes: 
+    - `tv_` for `TextView`
+    - `iv_` for `ImageView`
+    - `et_` for `EditText`
+    - `btn_` for `Button` or [ProgressButtonView][1]
+    - `ibtn_` for `ImageButton`
+    - `v_` for `View` or exceptionally its semantic name
+    - `scrv_` for `ScrollView` or exceptionally `scrollView` *
+    - `pbr_` for `ProgressBar` or exceptionally `progressBar` *
+    - `rv_` for `RecyclerView` or exceptionally `recyclerView` *
+ - naming exceptions:
+    - If there is only one widget of a given type, exceptional names (*) can be used
+    - A `View` can be named with its role in the layout, e.g. `users_list_separator` or `user_detail_vertical_padding`
 
 # Kotlin
 
@@ -32,3 +45,5 @@ In Kotlin we will be using `anko`, so widgets naming will be simpler. Rest will 
     - semantic name (title, fullDescription, text)
 
 We will always keep semantic names as simple as possible. For example, we will use `text` instead of `fullDescription` or `descriptiveText`
+
+ [1]: https://github.com/voghDev/ProgressButtonView/
