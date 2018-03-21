@@ -46,4 +46,10 @@ In Kotlin we will be using `anko`, so widgets naming will be simpler. Rest will 
 
 We will always keep semantic names as simple as possible. For example, we will use `text` instead of `fullDescription` or `descriptiveText`
 
+# Spacing
+
+We follow the checkstyle guide from square to manage the horizontal spacing, such as parentheses after `if` or block openings.
+
+For the vertical spacing, we only use two kinds of vertical spacing: Consecutive lines and one-line spacing. The last one is used to separate blocks that are logically or semantically independent and may need differentation. For the rest, consecutive lines will be used. A two or more-line vertical spacing won't be accepted.
+
  [1]: https://github.com/voghDev/ProgressButtonView/
